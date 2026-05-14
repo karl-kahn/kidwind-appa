@@ -1,0 +1,17 @@
+{
+  "team": "Example Team",
+  "members": [
+    {
+      "id": "demo",
+      "name": "Demo Student",
+      "role": "student",
+      "attending": true
+    },
+    {
+      "id": "coach",
+      "name": "Demo Coach",
+      "role": "coach",
+      "attending": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+node_modules/
+test-results/
+playwright-report/
+
+# Local secrets + state
+.env
+.onshape-token.json
+.sessions.json
+
+# Runtime data (per-project — users typically wire APPA_PROJECT_DIR to an external dir)
+transcripts/
+design-journal/photos/
+gfm-photos/
+presentation-photos/
+blade-designs/generated/
+
+# OS / editor
+.DS_Store
+*.swp

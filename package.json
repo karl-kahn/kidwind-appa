@@ -1,0 +1,28 @@
+{
+  "name": "kidwind-appa",
+  "version": "1.0.0",
+  "description": "Appa — a web chat tutor + team workspace for middle-school KidWind teams. Web frontend + Node server that spawns Claude CLI sessions with a tutor persona.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "summarize": "node summarize.js",
+    "test": "npx playwright test"
+  },
+  "keywords": ["kidwind", "wind-turbine", "education", "claude", "tutor"],
+  "author": "Karl Kahn",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/karl-kahn/kidwind-appa"
+  },
+  "dependencies": {
+    "@jscad/modeling": "2.13.0",
+    "@jscad/stl-serializer": "2.1.23",
+    "dotenv": "17.3.1",
+    "express": "^5.2.1",
+    "multer": "^2.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
